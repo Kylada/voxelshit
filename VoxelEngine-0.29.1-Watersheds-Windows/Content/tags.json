@@ -1,0 +1,15 @@
+{
+  "wood": ["planks", "wood", "charcoal", "jungle planks", "jungle wood"],
+  "foliage": ["leaves", "jungle leaves", "vines", "moss"],
+  "plant": ["greens", "cactus", "<foliage>", "<wood>"],
+  "burnable": ["<plant>", "gunpowder", "coal", "oil"],
+  "water": ["ice", "snow", "packed snow", "water"],
+  "sedimentary": ["sandstone"],
+  "dense_rock": ["dense rock", "extremely dense rock"],
+  "volcanic_rock": ["volcanic rock"],
+  "rock": ["stone", "frozen rock", "<sedimentary>", "<dense_rock>", "<volcanic_rock>"],
+  "coral": ["living coral", "dead coral"],
+  "waterworks": ["aquifer", "seep"],
+  "fiery": ["lava", "eternal fire", "fire", "fire_static"],
+  "any": ["<burnable>", "<water>", "<rock>", "<coral>", "<waterworks>", "<fiery>", "glass", "mud", "vacuum", "air", "sand", "dirt", "metal", "slime"]
+}

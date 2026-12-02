@@ -1,0 +1,642 @@
+[
+  {
+    "name": "vines burning",
+    "reagents": [
+      {
+        "match": "vines"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 120,
+    "priority": 10
+  },
+  {
+    "name": "moss burning",
+    "reagents": [
+      {
+        "match": "moss"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 120,
+    "priority": 10
+  },
+  {
+    "name": "hot lava forms volcanic rock",
+    "reagents": [
+      {
+        "match": "lava",
+        "minTemperature": 700
+      },
+      {
+        "match": "<water>"
+      }
+    ],
+    "products": [
+      {
+        "material": "volcanic rock"
+      },
+      {
+        "material": "volcanic rock"
+      }
+    ],
+    "ticks": 20,
+    "priority": 5
+  },
+  {
+    "name": "cool lava forms stone",
+    "reagents": [
+      {
+        "match": "lava",
+        "maxTemperature": 699.999
+      },
+      {
+        "match": "<water>"
+      }
+    ],
+    "products": [
+      {
+        "material": "stone"
+      },
+      {
+        "material": "stone"
+      }
+    ],
+    "ticks": 20,
+    "priority": 4
+  },
+  {
+    "name": "cactus releases water near fire",
+    "reagents": [
+      {
+        "match": "cactus"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "water"
+      }
+    ],
+    "ticks": 120,
+    "priority": 12
+  },
+  {
+    "name": "jungle leaves burning",
+    "reagents": [
+      {
+        "match": "jungle leaves"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 120,
+    "priority": 10
+  },
+  {
+    "name": "jungle wood burning",
+    "reagents": [
+      {
+        "match": "jungle wood"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 180,
+    "priority": 10
+  },
+  {
+    "name": "jungle planks burning",
+    "reagents": [
+      {
+        "match": "jungle planks"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 150,
+    "priority": 10
+  },
+  {
+    "name": "cooled moving fire extinguishes",
+    "reagents": [
+      {
+        "match": "fire",
+        "maxTemperature": 100
+      }
+    ],
+    "products": [
+      {
+        "material": "air"
+      }
+    ],
+    "ticks": 0,
+    "priority": 100,
+    "parallel": true
+  },
+  {
+    "name": "cooled stationary fire extinguishes",
+    "reagents": [
+      {
+        "match": "fire_static",
+        "maxTemperature": 100
+      }
+    ],
+    "products": [
+      {
+        "material": "air"
+      }
+    ],
+    "ticks": 0,
+    "priority": 100,
+    "parallel": true
+  },
+  {
+    "name": "charcoal burning without air",
+    "reagents": [
+      {
+        "match": "charcoal"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 240,
+    "priority": 10
+  },
+  {
+    "name": "charcoal burning with air",
+    "reagents": [
+      {
+        "match": "charcoal"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 240,
+    "priority": 11
+  },
+  {
+    "name": "coal burning without air",
+    "reagents": [
+      {
+        "match": "coal"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 240,
+    "priority": 10
+  },
+  {
+    "name": "coal burning with air",
+    "reagents": [
+      {
+        "match": "coal"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 240,
+    "priority": 11
+  },
+  {
+    "name": "oil burning without air",
+    "reagents": [
+      {
+        "match": "oil"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 50,
+    "priority": 10
+  },
+  {
+    "name": "leaves burning",
+    "reagents": [
+      {
+        "match": "leaves"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 120,
+    "priority": 10
+  },
+  {
+    "name": "wood burning",
+    "reagents": [
+      {
+        "match": "wood"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 180,
+    "priority": 10
+  },
+  {
+    "name": "planks burning",
+    "reagents": [
+      {
+        "match": "planks"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 150,
+    "priority": 10
+  },
+  {
+    "name": "oil burning with air",
+    "reagents": [
+      {
+        "match": "oil"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 50,
+    "priority": 11
+  },
+  {
+    "name": "gunpowder burning",
+    "reagents": [
+      {
+        "match": "gunpowder"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 10,
+    "priority": 10
+  },
+  {
+    "name": "burning",
+    "reagents": [
+      {
+        "match": "<burnable>"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 110
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "combustionSource": 0
+      },
+      {
+        "material": "fire",
+        "combustionSource": 0
+      }
+    ],
+    "ticks": 240,
+    "priority": 0
+  },
+  {
+    "name": "fire dissipates",
+    "reagents": [
+      {
+        "match": "fire"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      }
+    ],
+    "products": [
+      {
+        "material": "air"
+      }
+    ],
+    "ticks": 120,
+    "priority": 0
+  },
+  {
+    "name": "glass from sand",
+    "reagents": [
+      {
+        "match": "sand"
+      },
+      {
+        "match": "<fiery>",
+        "minTemperature": 500
+      }
+    ],
+    "products": [
+      {
+        "material": "glass"
+      }
+    ],
+    "ticks": 40,
+    "priority": 0
+  },
+  {
+    "name": "mud from dirt and water",
+    "reagents": [
+      {
+        "match": "dirt"
+      },
+      {
+        "match": "water"
+      },
+      {
+        "match": "water"
+      }
+    ],
+    "products": [
+      {
+        "material": "mud"
+      }
+    ],
+    "ticks": 20,
+    "priority": 0
+  },
+  {
+    "name": "static fire expires",
+    "reagents": [
+      {
+        "match": "fire_static"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      },
+      {
+        "match": "<any>"
+      }
+    ],
+    "products": [
+      {
+        "material": "air"
+      }
+    ],
+    "ticks": 180,
+    "priority": 0
+  },
+  {
+    "name": "static fire emits flame",
+    "reagents": [
+      {
+        "match": "fire_static"
+      },
+      {
+        "match": "air"
+      },
+      {
+        "match": "air"
+      }
+    ],
+    "products": [
+      {
+        "material": "fire_static",
+        "preserveParameters": true
+      },
+      {
+        "material": "fire"
+      }
+    ],
+    "ticks": 40,
+    "priority": 0,
+    "parallel": true
+  }
+]
